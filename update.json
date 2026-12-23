@@ -1,0 +1,4 @@
+{
+ "release": "{\"product\":\"esp32clock\",\"version\":\"1.0.0\",\"date\":\"2026-12-23\",\"notes\":[\"One-button updates from the clock's page\",\"Even spacing between the time's digits\"],\"files\":[{\"name\":\"firmware.bin\",\"url\":\"v1.0.0/firmware.bin\",\"size\":1397760,\"sha256\":\"97e84d232f8e0efcdc3e1047a79bcc46ef09805d8a8db97d421a8d7b892acf4f\"},{\"name\":\"index.htm.gz\",\"url\":\"v1.0.0/index.htm.gz\",\"size\":63836,\"sha256\":\"03ecc944ad96c2a240433abeeed954afe9e79ca1fd14b1bba332180a1c48e6e7\"},{\"name\":\"wifi.htm\",\"url\":\"v1.0.0/wifi.htm\",\"size\":11645,\"sha256\":\"73bf80109dd71f69b18c2ca3f8cbedc4a6d2926caa14174e7aac7b4e4e04fb78\"}]}",
+ "signature": "MEQCIB6Je0lFyD3EOWpOruN+39Lzjilfe168fTX4F9slNF7fAiAey00nsr6O58Slnq4EWxWPO94FrpboC7X4bUbFoHahFw=="
+}
